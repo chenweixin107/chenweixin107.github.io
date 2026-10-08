@@ -5,7 +5,7 @@ title: Curriculum Vitáe
 nav_title: CV
 nav: true
 nav_order: 4
-cv_pdf: https://drive.google.com/file/d/1B4TrjFPfGpQ8gEaTMcAC5mo-ThBXc2i0/view?usp=sharing
+cv_pdf: https://drive.google.com/file/d/1LDLYNzFwkl_ItfeXZxBPfJzZWaFHNDho/view?usp=sharing
 ---
 
 
